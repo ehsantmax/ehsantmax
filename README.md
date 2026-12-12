@@ -37,9 +37,9 @@
 
 <h3><code>~/contact</code></h3>
 
-<a href="mailto:YOUR_EMAIL"><img src="./assets/contact-email.svg" alt="email" height="44" /></a>
-<a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="./assets/contact-telegram.svg" alt="linkedin" height="44" /></a>
-<a href="https://x.com/YOUR_X"><img src="./assets/contact-x.svg" alt="x" height="44" /></a>
+<a href="mailto:ehsantmax@gmail.com"><img src="./assets/contact-email.svg" alt="email" height="44" /></a>
+<a href="https://t.me/ehsantmax"><img src="./assets/contact-telegram.svg" alt="linkedin" height="44" /></a>
+<a href="https://x.com/ehsantmaxdev"><img src="./assets/contact-x.svg" alt="x" height="44" /></a>
 
 <br/>
 
